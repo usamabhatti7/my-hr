@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="My HR logo">
+<style>.d{transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-in-out infinite}@keyframes p{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.65}}@media(prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<rect width="48" height="48" rx="12" fill="#0E7C66"/>
+<circle cx="22" cy="17" r="7" fill="#fff"/>
+<path d="M9 38c0-7.5 6-12 13-12s13 4.5 13 12z" fill="#fff"/>
+<circle class="d" cx="36" cy="12" r="4" fill="#FFC857"/>
+</svg>
